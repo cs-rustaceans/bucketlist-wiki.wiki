@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/12964811/230593073-4831a44d-da87-418f-a8a6-5827bcb384f8.png)
+![image](https://user-images.githubusercontent.com/12964811/230795139-a8a604ad-8899-4255-917e-f2d78526be90.png)
 
 Link: https://dbdiagram.io/d/642feb568615191cfa8c27f6
 ```dbml
@@ -7,7 +7,7 @@ Link: https://dbdiagram.io/d/642feb568615191cfa8c27f6
 
 Table users {
   id int [pk]
-  type enum [note: 'employee / admin']
+  role enum [note: 'employee / admin']
   email string
   password string [note: 'hashed']
 }
@@ -25,6 +25,7 @@ Table destinations {
 Table bucket_items {
   id int [pk]
   destinationId int
+  ownerId int
   startDate date
   endDate date
 }
@@ -32,5 +33,4 @@ Table bucket_items {
 Ref: destinations.ownerId > users.id
 
 Ref: bucket_items.destinationId > destinations.id
-
 ```
