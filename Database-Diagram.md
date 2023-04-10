@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/12964811/230795139-a8a604ad-8899-4255-917e-f2d78526be90.png)
+![image](https://user-images.githubusercontent.com/12964811/230849181-e2e4ee64-0ed8-4b91-9d5b-6e2e148460fc.png)
 
 Link: https://dbdiagram.io/d/642feb568615191cfa8c27f6
 ```dbml
@@ -10,6 +10,13 @@ Table users {
   role enum [note: 'employee / admin']
   email string
   password string [note: 'hashed']
+}
+
+Table sessions {
+  id int [pk]
+  userId int
+  createdAt date
+  expiresAt date
 }
 
 Table destinations {
@@ -30,7 +37,11 @@ Table bucket_items {
   endDate date
 }
 
+Ref: sessions.userId > users.id
+
 Ref: destinations.ownerId > users.id
 
 Ref: bucket_items.destinationId > destinations.id
+
+Ref: bucket_items.ownerId > users.id
 ```
