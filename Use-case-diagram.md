@@ -1,4 +1,4 @@
 Last updated: 28.03.2023
 
 ![image](https://user-images.githubusercontent.com/12964811/230593574-f5cfb22d-490e-47f4-8a3e-5674a9e0d62a.png)
-![usecase_diagram](https://github.com/cs-rustaceans/bucketlist-wiki/assets/17413283/a0c0daab-07c2-4b67-8cac-04e2473db48b)
+![usecase_diagram](https://github.com/cs-rustaceans/bucketlist-wiki/assets/17413283/01762c59-b63f-4b95-affe-49f7847b6eb0)
